@@ -1,0 +1,35 @@
+SATS and the NTC Mission: A Reflection
+Student Attendance Tracker System — Professor Scenario
+Submitted by: Almoguera, Mark John Riel A.
+
+Overview
+The chosen scenario for the Student Attendance Tracker System (SATS) places a Professor at the center of daily attendance operations at the National Teachers College. This was not a purely technical decision. The Professor role was selected because it sits at the intersection of two things NTC stands for most: the formation of character in future educators, and a direct, accountable response to the educational needs of the Filipino people.
+This reflection explains how that scenario connects to NTC's institutional mission.
+
+NTC's Mission, Briefly Stated
+National Teachers College exists to produce competent, values-driven teachers who are prepared to serve Philippine society. Its mission emphasizes academic excellence, professional integrity, and a deep sense of social responsibility — particularly toward the communities and learners that Filipino public education is meant to serve.
+
+How the Scenario Reflects the Mission
+1. Accountability as a Form of Character
+In the SATS scenario, the Professor does not simply mark students present or absent — every record is timestamped, attributed to a specific faculty member, and stored in an auditable log. The system makes it impossible to be careless with attendance data without leaving a trace.
+This design choice reflects one of NTC's core character values: accountability. A teacher who takes attendance seriously is a teacher who takes their students seriously. When the system surfaces that BSIT 2.5 has a 65% attendance rate, it is not just a data point — it is a prompt for the professor to act. Good character, in a teaching context, means responding to that prompt rather than ignoring it.
+The Pending Approvals module reinforces this. Excuse slips do not simply disappear into a filing cabinet; they move through a visible workflow with waiting-day counters and urgency flags. Accountability is built into the architecture.
+
+2. Responsiveness to Filipino Students' Needs
+The 1987 Philippine Constitution mandates that the State promote the right of every citizen to quality education. Teacher training institutions like NTC are part of the delivery chain for that mandate. If future teachers graduate without understanding how to track, analyze, and respond to student attendance patterns, the students they eventually serve — many of them in under-resourced public schools — are the ones who lose.
+The SATS scenario models the kind of data-driven responsiveness that modern Filipino classrooms need. The Reports and Analytics module does not just count absences; it breaks them down by subject, section, and time period. A professor who reviews this data regularly is a professor who can identify at-risk students early, coordinate with the registrar before a situation becomes irreversible, and document everything needed for institutional accountability.
+This is responsiveness in the most direct sense: seeing a need in the data and acting on it before it becomes a crisis.
+
+3. Professional Integrity in Public Service
+Teaching in the Philippines is recognized as a profession under Republic Act No. 7836, the Philippine Teachers Professionalization Act. That law does not just set licensure standards — it establishes a code of professional conduct that includes honesty, diligence, and the ethical handling of student records.
+The SATS Professor scenario is built around these obligations. Every record the professor submits carries their name. Every approval or rejection is logged. The Audit Log page makes the entire history of the system visible to administrators. This architecture assumes that the professor is a professional acting in good faith — and makes it structurally difficult to act otherwise.
+For student-teachers at NTC who will eventually use systems like this in their own classrooms, observing this kind of integrity modeled in their own academic environment is itself a form of character formation.
+
+4. Equity Through Visibility
+One of the persistent challenges in Philippine public education is that the students most at risk are often the least visible. They stop attending, and no one notices until it is too late. The SATS system, as demonstrated in the Professor scenario, makes absence visible immediately — not at the end of the semester when a student fails, but on the day it happens.
+The Dashboard's real-time summary (Present: 1,087 · Absent: 98 · Late: 63) gives the professor a picture of the entire section at a glance. The notification system escalates overdue approvals automatically. These are not just features — they are equity mechanisms. They exist so that no student falls through the cracks because a professor was too busy or the paperwork was too slow.
+Serving the Republic of the Philippines means serving its most vulnerable learners first. A well-implemented attendance system is one small but concrete way that institutions can do exactly that.
+
+Conclusion
+The Professor scenario was chosen because it is the most human-facing role in the system. The professor is the person who knows the student's name, notices when they are gone, and decides what to do about it. Everything else in the system — the charts, the approvals, the audit logs — exists to support that human judgment and make it more reliable, more fair, and more accountable.
+That is what NTC's mission looks like when it is translated into software: not a system that replaces the teacher's role, but one that makes the teacher more capable of fulfilling it — in service of Filipino students, Filipino families, and the larger project of building a more educated and equitable Republic.
